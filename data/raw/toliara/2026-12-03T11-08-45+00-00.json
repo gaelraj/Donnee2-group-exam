@@ -1,0 +1,34 @@
+{
+  "city": {
+    "city": "Toliara",
+    "country": "Madagascar",
+    "latitude": -23.35,
+    "longitude": 43.6667
+  },
+  "collected_at_utc": "2026-12-03T11:08:45+00:00",
+  "source": "openweather_air_pollution_current",
+  "response": {
+    "coord": {
+      "lon": 43.6667,
+      "lat": -23.35
+    },
+    "list": [
+      {
+        "main": {
+          "aqi": 1
+        },
+        "components": {
+          "co": 65.18,
+          "no": 0.01,
+          "no2": 0.03,
+          "o3": 42.02,
+          "so2": 0.63,
+          "pm2_5": 3,
+          "pm10": 11.34,
+          "nh3": 0.22
+        },
+        "dt": 1796296125
+      }
+    ]
+  }
+}
